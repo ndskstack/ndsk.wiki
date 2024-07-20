@@ -4,7 +4,7 @@ It is mainly built using node, hapi.js, react, and mongodb, and esbuild is used 
 
 **advantages:**
 1. No configuration required
-2. Simple, compact, safe, fast, Ready out of the box
+2. Simple, small, safe, fast, Ready out of the box
 3. Supports automatic code updates. No need to restart the server with tools such as (nodemon) every time you modify the code.
 4. Compilation speed is increased by 20-30 times using esbuild.
 5. Powerful routing function.
