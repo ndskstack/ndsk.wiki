@@ -10,6 +10,6 @@ advantages:
 5. Powerful routing function.
 6. Supports ES5\ES6+ at the same time
 
-Does not support TypeScript. You can use Joi in javascript for type verification.
-
-Does not support HRM hot update. Nodestack uses liveReload for page reload.
+not support：
+1. Does not support TypeScript. You can use Joi in javascript for type verification.
+2. Does not support HRM hot update. Nodestack uses liveReload for page reload.
