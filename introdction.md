@@ -1,4 +1,4 @@
-NodeStack is a full-stack framework for JavaScript developers, allowing you to create high-performance, high-quality programs with minimal code, all with the goal of improving development efficiency.
+**NodeStack is a full-stack framework for JavaScript developers, allowing you to create high-performance, high-quality programs with minimal code, all with the goal of improving development efficiency.**
 
 It is mainly built using node, hapi.js, react, and mongodb, and esbuild is used as a compilation tool.
 
