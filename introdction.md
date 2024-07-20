@@ -2,7 +2,7 @@ NodeStack is a full-stack framework for JavaScript developers, allowing you to c
 
 It is mainly built using node, hapi.js, react, and mongodb, and esbuild is used as a compilation tool.
 
-Main advantages:
+advantages:
 1. No configuration required
 2. Simple, compact, safe, fast, and ready to use
 3. Supports automatic code updates. No need to restart the server with tools such as (nodemon) every time you modify the code.
